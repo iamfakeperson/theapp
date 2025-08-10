@@ -1,0 +1,942 @@
+{
+    "examId": 4,
+    "examName": "IPMAT ROHTAK",
+    "sections": [
+        {
+            "sectionId": 12,
+            "sectionName": "Quantitative Ability",
+            "chapters": [
+                {
+                    "chapterId": 1,
+                    "chapterName": "AVERAGES",
+                    "topics": [
+                        {
+                            "topicId": 1,
+                            "topicName": "Weighted average",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3712,
+                            "topicName": "Basic concept of average, formula and usage ",
+                            "weightage": 70
+                        },
+                        {
+                            "topicId": 3713,
+                            "topicName": "Change in average due to adding/ removing/ replacing items",
+                            "weightage": 70
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 2,
+                    "chapterName": "MIXTURES & ALLIGATION",
+                    "topics": [
+                        {
+                            "topicId": 3714,
+                            "topicName": "Alligaion Rule and its application",
+                            "weightage": 70
+                        },
+                        {
+                            "topicId": 3715,
+                            "topicName": "Successive replacement / transfer of liquid",
+                            "weightage": 60
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 3,
+                    "chapterName": "WORK & TIME",
+                    "topics": [
+                        {
+                            "topicId": 3716,
+                            "topicName": "Effeciency-Work-Time relation and basic problems",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3717,
+                            "topicName": "Effeciency-Work-Time relation and  moderate level problems",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3718,
+                            "topicName": "Efficiency -Work-Time relation and Maxima/ Minima based problems",
+                            "weightage": 30
+                        },
+                        {
+                            "topicId": 3719,
+                            "topicName": "Efficiency equivalence",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 3720,
+                            "topicName": "MDH Rule or Chain rule",
+                            "weightage": 60
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 4,
+                    "chapterName": "PIPES & CISTERN",
+                    "topics": [
+                        {
+                            "topicId": 3721,
+                            "topicName": "Pipes & Cistern- basic problems",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3722,
+                            "topicName": "Pipes & Cistern- moderate level problems",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 3723,
+                            "topicName": "Pipes & Cistern- Maxima/ Minima based problems",
+                            "weightage": 30
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 5,
+                    "chapterName": "PLANE GEOMETRY",
+                    "topics": [
+                        {
+                            "topicId": 37,
+                            "topicName": "Lines & Angles",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3724,
+                            "topicName": "Triangles & their properties",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3725,
+                            "topicName": "Special points & lines or line segments in a traingle",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 3726,
+                            "topicName": "Quadrilaterals & their properties",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 3727,
+                            "topicName": "Circle & its properties",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3728,
+                            "topicName": "Similarity of Traingles & its application",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3729,
+                            "topicName": "Congruency of Traingles",
+                            "weightage": 30
+                        },
+                        {
+                            "topicId": 3730,
+                            "topicName": "Polygons &  their properties",
+                            "weightage": 40
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 6,
+                    "chapterName": "MENSURATION",
+                    "topics": [
+                        {
+                            "topicId": 3731,
+                            "topicName": "Area & Perimeter",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3732,
+                            "topicName": "Surface Area & Volume",
+                            "weightage": 60
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 7,
+                    "chapterName": "NUMBER SYSTEM",
+                    "topics": [
+                        {
+                            "topicId": 3733,
+                            "topicName": "Number Properties & Operations",
+                            "weightage": 75
+                        },
+                        {
+                            "topicId": 99,
+                            "topicName": "Divisibility Rule",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3734,
+                            "topicName": "Count of Multiples, IGF & Trailing zeros ",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3735,
+                            "topicName": "HCF LCM - their properties and  application",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3736,
+                            "topicName": "Determination of unit & tens digit (cyclicity)",
+                            "weightage": 70
+                        },
+                        {
+                            "topicId": 113,
+                            "topicName": "Base System",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 104,
+                            "topicName": "Factor Theory",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 114,
+                            "topicName": "Remainders",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 3737,
+                            "topicName": "Numbers based puzzle",
+                            "weightage": 30
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 8,
+                    "chapterName": "ALGEBRA",
+                    "topics": [
+                        {
+                            "topicId": 3738,
+                            "topicName": "Basic Algebra- Polynomials",
+                            "weightage": 75
+                        },
+                        {
+                            "topicId": 3739,
+                            "topicName": "Linear Equations",
+                            "weightage": 75
+                        },
+                        {
+                            "topicId": 3740,
+                            "topicName": "Basic Algebra- Surds & Indices",
+                            "weightage": 75
+                        },
+                        {
+                            "topicId": 3741,
+                            "topicName": "Quadratic Equations",
+                            "weightage": 75
+                        },
+                        {
+                            "topicId": 3742,
+                            "topicName": "Cubic & Higher Order Equations",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 3743,
+                            "topicName": "Sets & Relations",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3744,
+                            "topicName": "Functions",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3745,
+                            "topicName": "Polynomial  Inequalities",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 3746,
+                            "topicName": "Series & Progressions",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 186,
+                            "topicName": "Binomial Theorem",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3747,
+                            "topicName": "Basic Algebra- Identities",
+                            "weightage": 75
+                        },
+                        {
+                            "topicId": 3748,
+                            "topicName": "Logarithm",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 3749,
+                            "topicName": "Maxima & Minima ",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 187,
+                            "topicName": "Number of Integral Solutions",
+                            "weightage": 40
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 9,
+                    "chapterName": "COORDINATE GEOMETRY",
+                    "topics": [
+                        {
+                            "topicId": 3750,
+                            "topicName": "Distance & Section Formula",
+                            "weightage": 75
+                        },
+                        {
+                            "topicId": 3751,
+                            "topicName": "Area of triangle & other polygons",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3752,
+                            "topicName": "Straight Lines",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3753,
+                            "topicName": "Circles & tangents",
+                            "weightage": 25
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 10,
+                    "chapterName": "SET THEORY",
+                    "topics": [
+                        {
+                            "topicId": 3610,
+                            "topicName": "Properties and types of sets",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3754,
+                            "topicName": "Word Problems in Set theory",
+                            "weightage": 60
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 11,
+                    "chapterName": "SPEED DISTANCE AND TIME",
+                    "topics": [
+                        {
+                            "topicId": 3755,
+                            "topicName": "Speed, Distance, Time relation & related problems",
+                            "weightage": 75
+                        },
+                        {
+                            "topicId": 12,
+                            "topicName": "Average Speed",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 214,
+                            "topicName": "Relative Speed",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3756,
+                            "topicName": "Boats & Stream",
+                            "weightage": 70
+                        },
+                        {
+                            "topicId": 3757,
+                            "topicName": "Races",
+                            "weightage": 50
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 14,
+                    "chapterName": "SIMPLE & COMPOUND INTEREST",
+                    "topics": [
+                        {
+                            "topicId": 3758,
+                            "topicName": "Simple Interest",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3759,
+                            "topicName": "Compound Interest",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3760,
+                            "topicName": "Instalments",
+                            "weightage": 25
+                        },
+                        {
+                            "topicId": 3761,
+                            "topicName": "Application of both Simple & Compound Interest",
+                            "weightage": 40
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 15,
+                    "chapterName": "RATIO & PROPORTIONS",
+                    "topics": [
+                        {
+                            "topicId": 3762,
+                            "topicName": "Ratio & proportions",
+                            "weightage": 90
+                        },
+                        {
+                            "topicId": 3763,
+                            "topicName": "Variation in Ratio",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 3627,
+                            "topicName": "Partnerships",
+                            "weightage": 75
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 16,
+                    "chapterName": "PERMUTATIONS & COMBINATIONS",
+                    "topics": [
+                        {
+                            "topicId": 280,
+                            "topicName": "Principles of counting",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3764,
+                            "topicName": "Permutations or arrangements",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3765,
+                            "topicName": "Combinations or selections",
+                            "weightage": 75
+                        },
+                        {
+                            "topicId": 3766,
+                            "topicName": "Distribution of objects",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 3767,
+                            "topicName": "Number of Integral solutions using n+r-1 formula",
+                            "weightage": 25
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 17,
+                    "chapterName": "PROBABILITY",
+                    "topics": [
+                        {
+                            "topicId": 296,
+                            "topicName": "Basic problems on Probability",
+                            "weightage": 75
+                        },
+                        {
+                            "topicId": 3768,
+                            "topicName": "Moderate level problems on Probability",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 305,
+                            "topicName": "Conditional probability",
+                            "weightage": 25
+                        },
+                        {
+                            "topicId": 3769,
+                            "topicName": "Binomial Distrubtion in probability",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 18,
+                    "chapterName": "MATRICES & DETERMINANTS",
+                    "topics": [
+                        {
+                            "topicId": 3770,
+                            "topicName": "Matrices & Detreminants",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 19,
+                    "chapterName": "TRIGONOMETRY",
+                    "topics": [
+                        {
+                            "topicId": 3771,
+                            "topicName": "Trigonometry",
+                            "weightage": 25
+                        },
+                        {
+                            "topicId": 3772,
+                            "topicName": "Heights & Distance",
+                            "weightage": 60
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 487,
+                    "chapterName": "PROFIT/ LOSS & DISCOUNT",
+                    "topics": [
+                        {
+                            "topicId": 230,
+                            "topicName": "Profit & Loss",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3773,
+                            "topicName": "Mark-up & discount",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3774,
+                            "topicName": "Faulty measurement or Dishonest seller",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3775,
+                            "topicName": "Stocks & shares",
+                            "weightage": 50
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 488,
+                    "chapterName": "Data Interpretation",
+                    "topics": [
+                        {
+                            "topicId": 3776,
+                            "topicName": "Calculation based Data Interpretation",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 489,
+                    "chapterName": "Percentage",
+                    "topics": [
+                        {
+                            "topicId": 3777,
+                            "topicName": "Percentage & its application",
+                            "weightage": 80
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "sectionId": 14,
+            "sectionName": "Verbal Ability",
+            "chapters": [
+                {
+                    "chapterId": 59,
+                    "chapterName": "Reading Comprehension",
+                    "topics": [
+                        {
+                            "topicId": 827,
+                            "topicName": "Main Idea Identification",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 830,
+                            "topicName": "Style and Tone identification",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 831,
+                            "topicName": "Inferential reasoning",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 833,
+                            "topicName": "Vocab-in-Context",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 834,
+                            "topicName": "Developing Summaries",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 835,
+                            "topicName": "Sentence Rearrangement",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 836,
+                            "topicName": "Paracompletion",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 837,
+                            "topicName": "Odd sentence Identification",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 2547,
+                            "topicName": "Resolve the paradox",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3279,
+                            "topicName": "Evaluate the Argument",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3418,
+                            "topicName": "Title/Central Idea/Main Idea/Theme",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3419,
+                            "topicName": "Logical Structuring of Statements",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3420,
+                            "topicName": "Factual Questions",
+                            "weightage": 70
+                        },
+                        {
+                            "topicId": 3421,
+                            "topicName": "Antonyms",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3422,
+                            "topicName": "Synonyms",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3423,
+                            "topicName": "Questions seeking Assumptions",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3424,
+                            "topicName": "Question seeking Conclusions/Inferences",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3425,
+                            "topicName": "Questions asking you to Strengthen the Argument",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3426,
+                            "topicName": "Questions asking you to Weaken the Argument",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3427,
+                            "topicName": "Identify the Flaw in the argument",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3428,
+                            "topicName": "Parallel Reasoning",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3429,
+                            "topicName": "Boldface Statements",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3430,
+                            "topicName": "Identifying the Pattern of Reasoning",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3431,
+                            "topicName": "Theme/Title/Main Idea/Central Idea",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3432,
+                            "topicName": "Identify the Summary of the Paragraph/Passage",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3433,
+                            "topicName": "Identification of Definitely or Probably True/False statements/scenarios",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3434,
+                            "topicName": "Logical Completion of a paragraph",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 60,
+                    "chapterName": "Vocabulary",
+                    "topics": [
+                        {
+                            "topicId": 838,
+                            "topicName": "High Frequency Words",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 839,
+                            "topicName": "Confusables",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 840,
+                            "topicName": "Foreign Phrases",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 841,
+                            "topicName": "Proverbs",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 842,
+                            "topicName": "Idioms",
+                            "weightage": 70
+                        },
+                        {
+                            "topicId": 1017,
+                            "topicName": "One word substitution",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1018,
+                            "topicName": "Antonym",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1019,
+                            "topicName": "Synonym",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1020,
+                            "topicName": "Missspelled words",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1021,
+                            "topicName": "Homonym",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1022,
+                            "topicName": "Single filler",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 1023,
+                            "topicName": "Double filler",
+                            "weightage": 70
+                        },
+                        {
+                            "topicId": 1024,
+                            "topicName": "Triple filler",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1025,
+                            "topicName": "Cloze Test",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3435,
+                            "topicName": "Word Usage",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 68,
+                    "chapterName": "Conjunction",
+                    "topics": [
+                        {
+                            "topicId": 873,
+                            "topicName": "Conjunction Types",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 69,
+                    "chapterName": "Interjection",
+                    "topics": [
+                        {
+                            "topicId": 874,
+                            "topicName": "Interjection Types",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 70,
+                    "chapterName": "Figures of Speech",
+                    "topics": [
+                        {
+                            "topicId": 875,
+                            "topicName": "Figures of Speech Types",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 71,
+                    "chapterName": "Punctuation",
+                    "topics": [
+                        {
+                            "topicId": 876,
+                            "topicName": "Punctuation Types & Usage",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 72,
+                    "chapterName": "Parts of speech identification",
+                    "topics": [
+                        {
+                            "topicId": 877,
+                            "topicName": "Same word used as different parts of speech",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 73,
+                    "chapterName": "Subject verb aggrement",
+                    "topics": [
+                        {
+                            "topicId": 878,
+                            "topicName": "Subject verb aggrement",
+                            "weightage": 40
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 74,
+                    "chapterName": "Parallelism",
+                    "topics": [
+                        {
+                            "topicId": 879,
+                            "topicName": "Parallelism",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 97,
+                    "chapterName": "Grammar",
+                    "topics": [
+                        {
+                            "topicId": 1028,
+                            "topicName": "Modifiers",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3436,
+                            "topicName": "Verbals",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3437,
+                            "topicName": "Phrases and Clauses",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3438,
+                            "topicName": "Nouns",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3439,
+                            "topicName": "Pronouns",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3440,
+                            "topicName": "Articles & Demonstratives",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3441,
+                            "topicName": "Adjectives",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3442,
+                            "topicName": "Adverbs",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3443,
+                            "topicName": "Verbs",
+                            "weightage": 40
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 343,
+                    "chapterName": "Para Summary",
+                    "topics": [
+                        {
+                            "topicId": 3446,
+                            "topicName": "Para Summary",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 478,
+                    "chapterName": "Phrasal Verbs",
+                    "topics": [
+                        {
+                            "topicId": 872,
+                            "topicName": "Phrasal Verbs",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 479,
+                    "chapterName": "Para Completion",
+                    "topics": [
+                        {
+                            "topicId": 3444,
+                            "topicName": "Para Completion",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 480,
+                    "chapterName": "Parajumble",
+                    "topics": [
+                        {
+                            "topicId": 3445,
+                            "topicName": "Parajumble",
+                            "weightage": 0
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

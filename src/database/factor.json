@@ -1,0 +1,471 @@
+[
+  {
+    "topicName": "weighted average",
+    "topicId": 1,
+    "avg_difficulty_factor": 10.5,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 4
+  },
+  {
+    "topicName": "Properties of right angled triangle",
+    "topicId": 42,
+    "avg_difficulty_factor": 15.1,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 10
+  },
+  {
+    "topicName": "Properties of rectangle",
+    "topicId": 44,
+    "avg_difficulty_factor": 18.7,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 5
+  },
+  {
+    "topicName": "Properties of square",
+    "topicId": 45,
+    "avg_difficulty_factor": 6.3,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 3
+  },
+  {
+    "topicName": "Properties of rhombus",
+    "topicId": 48,
+    "avg_difficulty_factor": 13.4,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 12
+  },
+  {
+    "topicName": "Properties of trapezium",
+    "topicId": 49,
+    "avg_difficulty_factor": 20.1,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 7
+  },
+  {
+    "topicName": "Properties of cyclic quadrilateral",
+    "topicId": 51,
+    "avg_difficulty_factor": 8.8,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 4
+  },
+  {
+    "topicName": "General properties of  quadrilateral",
+    "topicId": 52,
+    "avg_difficulty_factor": 16.5,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 6
+  },
+  {
+    "topicName": "Triangle: Perimeter and area",
+    "topicId": 61,
+    "avg_difficulty_factor": 19.3,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 11
+  },
+  {
+    "topicName": "Quadrilateral: Perimeter and area",
+    "topicId": 62,
+    "avg_difficulty_factor": 5.2,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 5
+  },
+  {
+    "topicName": "Circle: Circumference and area",
+    "topicId": 63,
+    "avg_difficulty_factor": 12.7,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 8
+  },
+  {
+    "topicName": "Absolute liability",
+    "topicId": 558,
+    "avg_difficulty_factor": 21.0,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 4
+  },
+  {
+    "topicName": "Main Idea Identification",
+    "topicId": 827,
+    "avg_difficulty_factor": 7.5,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 15
+  },
+  {
+    "topicName": "Style and Tone identification",
+    "topicId": 830,
+    "avg_difficulty_factor": 14.8,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 5
+  },
+  {
+    "topicName": "Inferential reasoning",
+    "topicId": 831,
+    "avg_difficulty_factor": 18.2,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 13
+  },
+  {
+    "topicName": "Vocab-in-Context",
+    "topicId": 833,
+    "avg_difficulty_factor": 9.1,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 6
+  },
+  {
+    "topicName": "Developing Summaries",
+    "topicId": 834,
+    "avg_difficulty_factor": 17.0,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 9
+  },
+  {
+    "topicName": "Idioms",
+    "topicId": 842,
+    "avg_difficulty_factor": 19.9,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 3
+  },
+  {
+    "topicName": "Figures of Speech Types",
+    "topicId": 875,
+    "avg_difficulty_factor": 6.9,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 4
+  },
+  {
+    "topicName": "Title/Central Idea/Main Idea/Theme",
+    "topicId": 1782,
+    "avg_difficulty_factor": 15.3,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 14
+  },
+  {
+    "topicName": "Factual Questions",
+    "topicId": 1784,
+    "avg_difficulty_factor": 20.5,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 5
+  },
+  {
+    "topicName": "Synonyms",
+    "topicId": 1786,
+    "avg_difficulty_factor": 8.2,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 7
+  },
+  {
+    "topicName": "Question seeking Conclusions/Inferences",
+    "topicId": 1788,
+    "avg_difficulty_factor": 12.1,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 10
+  },
+  {
+    "topicName": "Theme/Title/Main Idea/Central Idea",
+    "topicId": 1796,
+    "avg_difficulty_factor": 18.8,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 8
+  },
+  {
+    "topicName": "Identify the Summary of the Paragraph/Passage",
+    "topicId": 1797,
+    "avg_difficulty_factor": 11.5,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 7
+  },
+  {
+    "topicName": "Identification of Definitely or Probably True/False statements/scenarios",
+    "topicId": 1798,
+    "avg_difficulty_factor": 16.0,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 6
+  },
+  {
+    "topicName": "Synonym",
+    "topicId": 1803,
+    "avg_difficulty_factor": 19.5,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 4
+  },
+  {
+    "topicName": "Homonym",
+    "topicId": 1805,
+    "avg_difficulty_factor": 5.7,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 3
+  },
+  {
+    "topicName": "Para Summary",
+    "topicId": 1822,
+    "avg_difficulty_factor": 13.9,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 8
+  },
+  {
+    "topicName": "Binary Logic",
+    "topicId": 1844,
+    "avg_difficulty_factor": 21.4,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 5
+  },
+  {
+    "topicName": "Quant based Reasoning",
+    "topicId": 1845,
+    "avg_difficulty_factor": 7.1,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 12
+  },
+  {
+    "topicName": "Reasoning based Data Interpretation",
+    "topicId": 1846,
+    "avg_difficulty_factor": 17.7,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 11
+  },
+  {
+    "topicName": "Conditional or Conditions based Arrangements",
+    "topicId": 1854,
+    "avg_difficulty_factor": 18.4,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 7
+  },
+  {
+    "topicName": "Identification of Facts vs Inference vs Judgements",
+    "topicId": 1885,
+    "avg_difficulty_factor": 10.9,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 6
+  },
+  {
+    "topicName": "Basic Concepts of Average",
+    "topicId": 1887,
+    "avg_difficulty_factor": 14.2,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 5
+  },
+  {
+    "topicName": "Pythagoras Theorem and Triplets",
+    "topicId": 1913,
+    "avg_difficulty_factor": 20.8,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 9
+  },
+  {
+    "topicName": "Sector & Segment of a circle",
+    "topicId": 1917,
+    "avg_difficulty_factor": 6.0,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 3
+  },
+  {
+    "topicName": "Perimeter and Area of Polygons",
+    "topicId": 1918,
+    "avg_difficulty_factor": 12.5,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 7
+  },
+  {
+    "topicName": "Cuboid properties and formulae",
+    "topicId": 1921,
+    "avg_difficulty_factor": 19.0,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 4
+  },
+  {
+    "topicName": "Cube properties and formulae",
+    "topicId": 1922,
+    "avg_difficulty_factor": 8.5,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 4
+  },
+  {
+    "topicName": "Application of Percentage",
+    "topicId": 1974,
+    "avg_difficulty_factor": 16.8,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 10
+  },
+  {
+    "topicName": "Governor General and Viceroys",
+    "topicId": 2048,
+    "avg_difficulty_factor": 21.2,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 3
+  },
+  {
+    "topicName": "Acts/Reforms",
+    "topicId": 2050,
+    "avg_difficulty_factor": 9.7,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 5
+  },
+  {
+    "topicName": "The Indian Subcontinent - Position / Extent Neighbours",
+    "topicId": 2051,
+    "avg_difficulty_factor": 15.7,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 4
+  },
+  {
+    "topicName": "Drainage System of India",
+    "topicId": 2059,
+    "avg_difficulty_factor": 18.1,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 6
+  },
+  {
+    "topicName": "Highlights of Indian Economy",
+    "topicId": 2127,
+    "avg_difficulty_factor": 5.0,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 7
+  },
+  {
+    "topicName": "Economic Planning",
+    "topicId": 2129,
+    "avg_difficulty_factor": 13.0,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 6
+  },
+  {
+    "topicName": "Indian Financial System",
+    "topicId": 2132,
+    "avg_difficulty_factor": 20.3,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 4
+  },
+  {
+    "topicName": "Banking in India",
+    "topicId": 2133,
+    "avg_difficulty_factor": 11.8,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 8
+  },
+  {
+    "topicName": "Foreign Trade",
+    "topicId": 2135,
+    "avg_difficulty_factor": 17.4,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 5
+  },
+  {
+    "topicName": "Important terms Related to Economy",
+    "topicId": 2139,
+    "avg_difficulty_factor": 19.7,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 3
+  },
+  {
+    "topicName": "Important International Organisations",
+    "topicId": 2140,
+    "avg_difficulty_factor": 7.8,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 6
+  },
+  {
+    "topicName": "Evolution of Indian Constitution",
+    "topicId": 2141,
+    "avg_difficulty_factor": 14.5,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 9
+  },
+  {
+    "topicName": "Summits/Events",
+    "topicId": 2167,
+    "avg_difficulty_factor": 21.6,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 2
+  },
+  {
+    "topicName": "Law of Torts- Defamation",
+    "topicId": 2203,
+    "avg_difficulty_factor": 4.8,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 7
+  },
+  {
+    "topicName": "Strict Liability",
+    "topicId": 2206,
+    "avg_difficulty_factor": 12.3,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 5
+  },
+  {
+    "topicName": "Breach of Contract",
+    "topicId": 2219,
+    "avg_difficulty_factor": 18.5,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 10
+  },
+  {
+    "topicName": "Time is an Essence of Contract",
+    "topicId": 2220,
+    "avg_difficulty_factor": 11.2,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 4
+  },
+  {
+    "topicName": "Law of Crimes- Abetment",
+    "topicId": 2222,
+    "avg_difficulty_factor": 16.2,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 6
+  },
+  {
+    "topicName": "General Exceptions in Criminal Law",
+    "topicId": 2223,
+    "avg_difficulty_factor": 19.2,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 8
+  },
+  {
+    "topicName": "Offences Against Property",
+    "topicId": 2228,
+    "avg_difficulty_factor": 6.6,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 5
+  },
+  {
+    "topicName": "Offences Against Body",
+    "topicId": 2229,
+    "avg_difficulty_factor": 13.7,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 7
+  },
+  {
+    "topicName": "Fundamental Rights (Part -III)",
+    "topicId": 2237,
+    "avg_difficulty_factor": 20.6,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 14
+  },
+  {
+    "topicName": "Constitutional Law- Doctrines",
+    "topicId": 2239,
+    "avg_difficulty_factor": 9.4,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 6
+  },
+  {
+    "topicName": "Environmental Law",
+    "topicId": 2246,
+    "avg_difficulty_factor": 17.9,
+    "Difficulty_lavel": "medium",
+    "no_of_questions": 4
+  },
+  {
+    "topicName": "Principles of natural justice",
+    "topicId": 2250,
+    "avg_difficulty_factor": 18.0,
+    "Difficulty_lavel": "hard",
+    "no_of_questions": 5
+  },
+  {
+    "topicName": "Current Legal News",
+    "topicId": 2253,
+    "avg_difficulty_factor": 10.1,
+    "Difficulty_lavel": "easy",
+    "no_of_questions": 11
+  }
+]

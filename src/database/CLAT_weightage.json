@@ -1,0 +1,1737 @@
+{
+    "examId": 2,
+    "examName": "CLAT",
+    "sections": [
+        {
+            "sectionId": 4,
+            "sectionName": "ENGLISH LANGUAGE",
+            "chapters": [
+                {
+                    "chapterId": 59,
+                    "chapterName": "Reading Comprehension",
+                    "topics": [
+                        {
+                            "topicId": 827,
+                            "topicName": "Main Idea Identification",
+                            "weightage": 90
+                        },
+                        {
+                            "topicId": 830,
+                            "topicName": "Style and Tone identification",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 831,
+                            "topicName": "Inferential reasoning",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 833,
+                            "topicName": "Vocab-in-Context",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 834,
+                            "topicName": "Developing Summaries",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 835,
+                            "topicName": "Sentence Rearrangement",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 836,
+                            "topicName": "Paracompletion",
+                            "weightage": 10
+                        },
+                        {
+                            "topicId": 837,
+                            "topicName": "Odd sentence Identification",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 2547,
+                            "topicName": "Resolve the paradox",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3279,
+                            "topicName": "Evaluate the Argument",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3418,
+                            "topicName": "Title/Central Idea/Main Idea/Theme",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3419,
+                            "topicName": "Logical Structuring of Statements",
+                            "weightage": 10
+                        },
+                        {
+                            "topicId": 3420,
+                            "topicName": "Factual Questions",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 3421,
+                            "topicName": "Antonyms",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3422,
+                            "topicName": "Synonyms",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 3423,
+                            "topicName": "Questions seeking Assumptions",
+                            "weightage": 10
+                        },
+                        {
+                            "topicId": 3424,
+                            "topicName": "Question seeking Conclusions/Inferences",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 3425,
+                            "topicName": "Questions asking you to Strengthen the Argument",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 3426,
+                            "topicName": "Questions asking you to Weaken the Argument",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 3427,
+                            "topicName": "Identify the Flaw in the argument",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3428,
+                            "topicName": "Parallel Reasoning",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3429,
+                            "topicName": "Boldface Statements",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3430,
+                            "topicName": "Identifying the Pattern of Reasoning",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3431,
+                            "topicName": "Theme/Title/Main Idea/Central Idea",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3432,
+                            "topicName": "Identify the Summary of the Paragraph/Passage",
+                            "weightage": 10
+                        },
+                        {
+                            "topicId": 3433,
+                            "topicName": "Identification of Definitely or Probably True/False statements/scenarios",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3434,
+                            "topicName": "Logical Completion of a paragraph",
+                            "weightage": 10
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 60,
+                    "chapterName": "Vocabulary",
+                    "topics": [
+                        {
+                            "topicId": 838,
+                            "topicName": "High Frequency Words",
+                            "weightage": 50
+                        },
+                        {
+                            "topicId": 839,
+                            "topicName": "Confusables",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 840,
+                            "topicName": "Foreign Phrases",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 841,
+                            "topicName": "Proverbs",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 842,
+                            "topicName": "Idioms",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1017,
+                            "topicName": "One word substitution",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1020,
+                            "topicName": "Missspelled words",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1021,
+                            "topicName": "Homonym",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1022,
+                            "topicName": "Single filler",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1023,
+                            "topicName": "Double filler",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1024,
+                            "topicName": "Triple filler",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1025,
+                            "topicName": "Cloze Test",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3435,
+                            "topicName": "Word Usage",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 68,
+                    "chapterName": "Conjunction",
+                    "topics": [
+                        {
+                            "topicId": 873,
+                            "topicName": "Conjunction Types",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 69,
+                    "chapterName": "Interjection",
+                    "topics": [
+                        {
+                            "topicId": 874,
+                            "topicName": "Interjection Types",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 70,
+                    "chapterName": "Figures of Speech",
+                    "topics": [
+                        {
+                            "topicId": 875,
+                            "topicName": "Figures of Speech Types",
+                            "weightage": 40
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 71,
+                    "chapterName": "Punctuation",
+                    "topics": [
+                        {
+                            "topicId": 876,
+                            "topicName": "Punctuation Types & Usage",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 72,
+                    "chapterName": "Parts of speech identification",
+                    "topics": [
+                        {
+                            "topicId": 877,
+                            "topicName": "Same word used as different parts of speech",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 73,
+                    "chapterName": "Subject verb aggrement",
+                    "topics": [
+                        {
+                            "topicId": 878,
+                            "topicName": "Subject verb aggrement",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 74,
+                    "chapterName": "Parallelism",
+                    "topics": [
+                        {
+                            "topicId": 879,
+                            "topicName": "Parallelism",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 97,
+                    "chapterName": "Grammar",
+                    "topics": [
+                        {
+                            "topicId": 1028,
+                            "topicName": "Modifiers",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3436,
+                            "topicName": "Verbals",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3437,
+                            "topicName": "Phrases and Clauses",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3438,
+                            "topicName": "Nouns",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3439,
+                            "topicName": "Pronouns",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3440,
+                            "topicName": "Articles & Demonstratives",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3441,
+                            "topicName": "Adjectives",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3442,
+                            "topicName": "Adverbs",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 3443,
+                            "topicName": "Verbs",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 343,
+                    "chapterName": "Para Summary",
+                    "topics": [
+                        {
+                            "topicId": 3446,
+                            "topicName": "Para Summary",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 478,
+                    "chapterName": "Phrasal Verbs",
+                    "topics": [
+                        {
+                            "topicId": 872,
+                            "topicName": "Phrasal Verbs",
+                            "weightage": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "sectionId": 5,
+            "sectionName": "GENERAL KNOWLEDGE",
+            "chapters": [
+                {
+                    "chapterId": 99,
+                    "chapterName": "Ancient History",
+                    "topics": [
+                        {
+                            "topicId": 1034,
+                            "topicName": "Historical Sources",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1035,
+                            "topicName": "Pre Historic Period",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1036,
+                            "topicName": "Harappan Civilization",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1037,
+                            "topicName": "Vedic Culture",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1038,
+                            "topicName": "Mahajanpada Period",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1039,
+                            "topicName": "Jainism and Buddhism",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1040,
+                            "topicName": "Maurya Period",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1041,
+                            "topicName": "Post Mauryan Period",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1042,
+                            "topicName": "Sangam Age",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1043,
+                            "topicName": "Gupta Period",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1044,
+                            "topicName": "Post Gupta Period",
+                            "weightage": 20
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 100,
+                    "chapterName": "Medieval History",
+                    "topics": [
+                        {
+                            "topicId": 1045,
+                            "topicName": "Early Medevial Period",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1046,
+                            "topicName": "Rajput Period",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1047,
+                            "topicName": "Cholas and Others",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1048,
+                            "topicName": "Sultanate Period",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1049,
+                            "topicName": "The Delhi Sultanate",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1050,
+                            "topicName": "Vijaynagar and Other Kingdoms",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1051,
+                            "topicName": "Religious Movements",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1052,
+                            "topicName": "Bhakti Movement",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1053,
+                            "topicName": "Sufi Movement",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1054,
+                            "topicName": "Mughal Period",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1055,
+                            "topicName": "Maratha State",
+                            "weightage": 60
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 101,
+                    "chapterName": "Modern History",
+                    "topics": [
+                        {
+                            "topicId": 1056,
+                            "topicName": "The Advent of Europeans",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 1057,
+                            "topicName": "Expansion of British Power",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 1058,
+                            "topicName": "Esocio Religious Reforms in 19th Century",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 1059,
+                            "topicName": "Revolt of 1857",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1060,
+                            "topicName": "Indian National Movement Moderate Phase",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 1061,
+                            "topicName": "Indian National Movement Extremist Phase",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 1062,
+                            "topicName": "Indian National Movement Gandhian Phase",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 1063,
+                            "topicName": "Important INC Sessions",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 1064,
+                            "topicName": "Governor General and Viceroys",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1065,
+                            "topicName": "Committee",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 1066,
+                            "topicName": "Acts/Reforms",
+                            "weightage": 40
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 102,
+                    "chapterName": "Indian Gerography",
+                    "topics": [
+                        {
+                            "topicId": 1067,
+                            "topicName": "The Indian Subcontinent - Position / Extent Neighbours",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1068,
+                            "topicName": "Physical Divisions of Indian Subcontinent",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1069,
+                            "topicName": "The Great Himalayas",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1070,
+                            "topicName": "The Great Northern Plains",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1071,
+                            "topicName": "The Peninsular Plateau",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1072,
+                            "topicName": "The Coastal Plains",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1073,
+                            "topicName": "The Great Indian Desert",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1074,
+                            "topicName": "The Island Group",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1075,
+                            "topicName": "Drainage System of India",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1076,
+                            "topicName": "Important Dams and Multipurpose Projects",
+                            "weightage": 60
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 103,
+                    "chapterName": "World Geography",
+                    "topics": [
+                        {
+                            "topicId": 1077,
+                            "topicName": "Transport In India",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1078,
+                            "topicName": "Origin of Earth",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1079,
+                            "topicName": "Solar System",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1080,
+                            "topicName": "Flora and Fauna",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1081,
+                            "topicName": "Atmosphere",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1082,
+                            "topicName": "Climatology",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1083,
+                            "topicName": "Oceanography",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1084,
+                            "topicName": "Latitudes and Longitudes / IST / IDL",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1085,
+                            "topicName": "Continents of the World",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1086,
+                            "topicName": "Important Towns",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1087,
+                            "topicName": "Important Industries",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 3660,
+                            "topicName": "Geographical Epithets",
+                            "weightage": 20
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 104,
+                    "chapterName": "Physics",
+                    "topics": [
+                        {
+                            "topicId": 1089,
+                            "topicName": "Unit",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1090,
+                            "topicName": "Motion ",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1091,
+                            "topicName": "Work / Energy and Power",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1092,
+                            "topicName": "Gravitation",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1093,
+                            "topicName": "Pressure",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1094,
+                            "topicName": "Floatation",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1095,
+                            "topicName": "Surface Tension",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1096,
+                            "topicName": "Viscosity",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1097,
+                            "topicName": "Elasticity",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1098,
+                            "topicName": "Simple Harmonic Motion",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1099,
+                            "topicName": "Wave",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1100,
+                            "topicName": "Sound Wave",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1101,
+                            "topicName": "Heat",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1102,
+                            "topicName": "Light ",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1103,
+                            "topicName": "Static Electricity",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1104,
+                            "topicName": "Current Electricity",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1105,
+                            "topicName": "Magnetism",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1106,
+                            "topicName": "Atomic and Nuclear Physics",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1107,
+                            "topicName": "Important Discoveries in Physics",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1108,
+                            "topicName": "Scientific Instruments",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1109,
+                            "topicName": "Inventions",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 105,
+                    "chapterName": "Chemistry",
+                    "topics": [
+                        {
+                            "topicId": 1110,
+                            "topicName": "Atomic Structure",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1111,
+                            "topicName": "Periodic Classiofication of Elements",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1112,
+                            "topicName": "Chemical  Bonding",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1113,
+                            "topicName": "Oxidation and Reduction",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1114,
+                            "topicName": "Solution",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1115,
+                            "topicName": "Behaviour of Gases and Energetics",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1116,
+                            "topicName": "Carbon and Its Compound",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1117,
+                            "topicName": "Fuels",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1118,
+                            "topicName": "Metallurgy",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1119,
+                            "topicName": "Important Facts about Some Metals",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1120,
+                            "topicName": "Man Made Substances",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1121,
+                            "topicName": "Important Discoveries",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 106,
+                    "chapterName": "Biology",
+                    "topics": [
+                        {
+                            "topicId": 1122,
+                            "topicName": "Classification of Organisms",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1123,
+                            "topicName": "Study of Cell Cytology",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1124,
+                            "topicName": "Genetics",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1125,
+                            "topicName": "Sex Determination",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1126,
+                            "topicName": "Organic Evolution",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1127,
+                            "topicName": "Classification of Plantae",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1128,
+                            "topicName": "Plant Morphology",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1129,
+                            "topicName": "Plant Tissue",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1130,
+                            "topicName": "Photosysthesis",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1131,
+                            "topicName": "Fossils",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1132,
+                            "topicName": "Plant Harmones",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1133,
+                            "topicName": "Plant Diseases",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1134,
+                            "topicName": "Ecology",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1135,
+                            "topicName": "Nitrogen Cycle",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1136,
+                            "topicName": "Pollution",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1137,
+                            "topicName": "Classification of Animal Kingdom",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1138,
+                            "topicName": "Animal Tissue",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1139,
+                            "topicName": "Human Blood",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1140,
+                            "topicName": "System of the Human Body",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1141,
+                            "topicName": "Nutrients",
+                            "weightage": 0
+                        },
+                        {
+                            "topicId": 1142,
+                            "topicName": "Human Diseases",
+                            "weightage": 0
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 107,
+                    "chapterName": "Economy",
+                    "topics": [
+                        {
+                            "topicId": 1143,
+                            "topicName": "Highlights of Indian Economy",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1144,
+                            "topicName": "Characterstics of Indian Economy",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1145,
+                            "topicName": "Economic Planning",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 1146,
+                            "topicName": "New Economic Policy",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1147,
+                            "topicName": "National Income",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1148,
+                            "topicName": "Indian Financial System",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1149,
+                            "topicName": "Banking in India",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 1150,
+                            "topicName": "Taxation System",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 1151,
+                            "topicName": "Foreign Trade",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1152,
+                            "topicName": "Unemployment",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1153,
+                            "topicName": "Poverty",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 1154,
+                            "topicName": "Inflation",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 1155,
+                            "topicName": "Important terms Related to Economy",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1156,
+                            "topicName": "Important International Organisations",
+                            "weightage": 100
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 108,
+                    "chapterName": "Indian Polity",
+                    "topics": [
+                        {
+                            "topicId": 683,
+                            "topicName": "Citizenship ",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 715,
+                            "topicName": "Directive Principles of State Policy",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 722,
+                            "topicName": "Supreme Court ",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1157,
+                            "topicName": "Evolution of Indian Constitution",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1158,
+                            "topicName": "Constituent Assembly and Making of the Constitution",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 1159,
+                            "topicName": "Sources of Indian Constitution",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1160,
+                            "topicName": "Important Parts / Articles of Indian Constitution",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 1161,
+                            "topicName": "Schedules of Indian Constitution",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1162,
+                            "topicName": "Features of Indian Constitution",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 1163,
+                            "topicName": "The Preamble",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 1164,
+                            "topicName": "Integration of Indian States",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 1165,
+                            "topicName": "The Union and Its Territories",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 1166,
+                            "topicName": "Reorganisation of Indian States",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 1167,
+                            "topicName": "Fundamental Rights",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 1168,
+                            "topicName": "Fundamental Duties",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 1169,
+                            "topicName": "Amendment of the Constitution",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 1170,
+                            "topicName": "Inmportant Constitutional Amendment Acts",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1171,
+                            "topicName": "Executive of the Union",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1172,
+                            "topicName": "The Parliament",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1173,
+                            "topicName": "Executive of the States",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1174,
+                            "topicName": "Panchayats and Muncipalities",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1175,
+                            "topicName": "High Court",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1176,
+                            "topicName": "Inter State Council",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1177,
+                            "topicName": "Finance Commission",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 1178,
+                            "topicName": "NITI Aayog",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 1179,
+                            "topicName": "Inter State Relations",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 1180,
+                            "topicName": "Emergency Provisions",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 1181,
+                            "topicName": "Elections",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1182,
+                            "topicName": "The Official Languages",
+                            "weightage": 20
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "sectionId": 6,
+            "sectionName": "LEGAL REASONING",
+            "chapters": [
+                {
+                    "chapterId": 41,
+                    "chapterName": "Law of Torts",
+                    "topics": [
+                        {
+                            "topicId": 530,
+                            "topicName": "Remoteness of Damage",
+                            "weightage": 10
+                        },
+                        {
+                            "topicId": 558,
+                            "topicName": "Absolute liability",
+                            "weightage": 30
+                        },
+                        {
+                            "topicId": 1185,
+                            "topicName": "Malicious prosecution ",
+                            "weightage": 10
+                        },
+                        {
+                            "topicId": 3662,
+                            "topicName": "Essential of Torts",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3663,
+                            "topicName": "General Defences to Law of Torts",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3664,
+                            "topicName": "Law of Torts- Negligence",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3665,
+                            "topicName": "Trespass to Body",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3666,
+                            "topicName": "Trespass to Chattel",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3667,
+                            "topicName": "Law of Torts- Defamation",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3668,
+                            "topicName": "Law of Torts- Nuisance",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3669,
+                            "topicName": "Strict Liability",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3670,
+                            "topicName": "Law of Torts- Vicarious liability",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3671,
+                            "topicName": "Vicarious Liability of State",
+                            "weightage": 10
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 42,
+                    "chapterName": "Law of Contracts",
+                    "topics": [
+                        {
+                            "topicId": 568,
+                            "topicName": "Counter Offer",
+                            "weightage": 10
+                        },
+                        {
+                            "topicId": 569,
+                            "topicName": "Specific Offer",
+                            "weightage": 10
+                        },
+                        {
+                            "topicId": 570,
+                            "topicName": "Cross Offer",
+                            "weightage": 10
+                        },
+                        {
+                            "topicId": 571,
+                            "topicName": "Invitation to Offer",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 573,
+                            "topicName": "Communication of Offer ",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 574,
+                            "topicName": "Communication of Acceptance",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 575,
+                            "topicName": "Revocation of Offer",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 597,
+                            "topicName": "Voidable Contract ",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 598,
+                            "topicName": "Void Agreements",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 602,
+                            "topicName": "Wagering Agreements",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 611,
+                            "topicName": "Contingent Contracts ",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 619,
+                            "topicName": "Frustration of contract ",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3237,
+                            "topicName": "Breach of contract",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3672,
+                            "topicName": "Law of Contracts- Agreement",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3673,
+                            "topicName": "Law of Contracts- Offer",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3674,
+                            "topicName": "General Types",
+                            "weightage": 10
+                        },
+                        {
+                            "topicId": 3675,
+                            "topicName": "Law of Contracts- Acceptance",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3676,
+                            "topicName": "Law of Contracts- Lawful Consideration",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3677,
+                            "topicName": "Law of Contracts- Lawful Object",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3678,
+                            "topicName": "Law of Contracts- Unlawful Consideration & Object",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3679,
+                            "topicName": "Law of Contracts- Free Consent",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3680,
+                            "topicName": "Law of Contracts- Capacity of parties",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3681,
+                            "topicName": "Special Types of Contracts",
+                            "weightage": 20
+                        },
+                        {
+                            "topicId": 3682,
+                            "topicName": "Time is an Essence of Contract",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3683,
+                            "topicName": "Specific Performance of Contract",
+                            "weightage": 40
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 43,
+                    "chapterName": "Law of Crimes",
+                    "topics": [
+                        {
+                            "topicId": 623,
+                            "topicName": "Elements Of A Crime ",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 624,
+                            "topicName": "Stages Of A Crime",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 625,
+                            "topicName": "Criminal Conspiracy ",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 634,
+                            "topicName": "Theft ",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 635,
+                            "topicName": "Extortion",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 636,
+                            "topicName": "Robbery ",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 637,
+                            "topicName": "Dacoity",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 638,
+                            "topicName": "Criminal Misappropriation Of Property ",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 639,
+                            "topicName": "Criminal Breach Of Trust",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 640,
+                            "topicName": "Cheating ",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 641,
+                            "topicName": "Mischief ",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 642,
+                            "topicName": "Forgery",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 643,
+                            "topicName": "Wrongful Restraint And Confinement ",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 644,
+                            "topicName": "Assault And Battery ",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 645,
+                            "topicName": "Kidnapping And Abduction ",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 646,
+                            "topicName": "Bigamy ",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 647,
+                            "topicName": "Culpable Homicide And Murder",
+                            "weightage": 10
+                        },
+                        {
+                            "topicId": 649,
+                            "topicName": "Waging War Against State",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 650,
+                            "topicName": "Sedition ",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 651,
+                            "topicName": "Unlawful Assembly ",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 1186,
+                            "topicName": "Section 498A-  cruelty  ",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3174,
+                            "topicName": "Criminal trespass",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3321,
+                            "topicName": "Criminal Defamation",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3684,
+                            "topicName": "Law of Crimes- Abetment",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3685,
+                            "topicName": "General Exceptions in Criminal Law",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3686,
+                            "topicName": "Dowry Death",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3687,
+                            "topicName": "Offences relating to Marriage",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3688,
+                            "topicName": "Offences Against Property",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3689,
+                            "topicName": "Offences Against Body",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3690,
+                            "topicName": "Offences against State",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3691,
+                            "topicName": "Offences relating to Religion",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3692,
+                            "topicName": "Offences relating to Documents",
+                            "weightage": 40
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 44,
+                    "chapterName": "Constitutional Law",
+                    "topics": [
+                        {
+                            "topicId": 1162,
+                            "topicName": "Features of Indian Constitution",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3693,
+                            "topicName": "Preamble of Indian Constitution",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3694,
+                            "topicName": "Union and its territory (Part-I)",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3695,
+                            "topicName": "Citizenship (Part-II)",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3696,
+                            "topicName": "Fundamental Rights (Part -III)",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 3697,
+                            "topicName": "Writs under Indian Constitution",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 3698,
+                            "topicName": "Constitutional Law- Doctrines",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3699,
+                            "topicName": "Directive Principles of State Policy and Fundamental Duties",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 3700,
+                            "topicName": "Constitutional Law- Executive",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3701,
+                            "topicName": "Constitutional Law- Legislature",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3702,
+                            "topicName": "Constitutional Law- Judiciary",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 3703,
+                            "topicName": "Constitutional Law- Amendments",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3704,
+                            "topicName": "Constitutional Law- Emergency",
+                            "weightage": 40
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 56,
+                    "chapterName": "Miscellaneous Laws",
+                    "topics": [
+                        {
+                            "topicId": 748,
+                            "topicName": "Hindu law ",
+                            "weightage": 60
+                        },
+                        {
+                            "topicId": 754,
+                            "topicName": "Muslim Law ",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 808,
+                            "topicName": "ADR (Alternate dispute resolution)",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 2584,
+                            "topicName": "Intellectual Property Rights",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 3089,
+                            "topicName": "Principles of natural justice",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3101,
+                            "topicName": "International Law",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3705,
+                            "topicName": "Environmental Law",
+                            "weightage": 80
+                        },
+                        {
+                            "topicId": 3706,
+                            "topicName": "Company Law",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3707,
+                            "topicName": "Consumer Protection Act",
+                            "weightage": 40
+                        },
+                        {
+                            "topicId": 3778,
+                            "topicName": "POCSO",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 3779,
+                            "topicName": "POSH",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 3780,
+                            "topicName": "IT act",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 3781,
+                            "topicName": "Medical Termination of Pregnancy act",
+                            "weightage": 80
+                        }
+                    ]
+                },
+                {
+                    "chapterId": 112,
+                    "chapterName": "Current Legal Knowledge",
+                    "topics": [
+                        {
+                            "topicId": 3708,
+                            "topicName": "Bills & Acts",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 3709,
+                            "topicName": "Current Legal News",
+                            "weightage": 100
+                        },
+                        {
+                            "topicId": 3710,
+                            "topicName": "Recent Judgements",
+                            "weightage": 100
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

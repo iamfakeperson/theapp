@@ -1,0 +1,220 @@
+# TR (Tutoring Recommendation) API Test Requests
+# Base URL: http://localhost:8080
+# Replace localhost:8080 with your actual server URL
+
+# =============================================================================
+# 1. INITIATE CHAT API
+# =============================================================================
+# Endpoint: POST /initiate_chat
+# Description: Initiates a chat conversation with the AI agent
+
+curl -X POST "http://localhost:8080/initiate_chat" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "session_id": "test_session_123",
+    "email": "user@example.com",
+    "user_input": "Hello, I need help with my studies",
+    "channel": "web",
+    "user_id": "user_456",
+    "user": {
+      "first_name": "John",
+      "last_name": "Doe",
+      "profile_url": "https://example.com/profile.jpg",
+      "id": "user_456"
+    },
+    "game_name": "Study Assistant",
+    "game_description": "AI-powered study planning and tutoring assistant"
+  }'
+
+# =============================================================================
+# 2. PROCESS VIDEO TOPICS API
+# =============================================================================
+# Endpoint: POST /process_video_topics
+# Description: Processes video content and extracts relevant topics
+
+curl -X POST "http://localhost:8080/process_video_topics" \
+  -H "Content-Type: application/json"
+
+# =============================================================================
+# 3. ASSESS QUESTION DIFFICULTY API
+# =============================================================================
+# Endpoint: POST /assess_question_difficulty
+# Description: Assesses the difficulty level of questions from a test
+
+curl -X POST "http://localhost:8080/assess_question_difficulty" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "test_id": "test_123",
+    "year": "2024"
+  }'
+
+# =============================================================================
+# 4. GENERATE STUDY PLAN API
+# =============================================================================
+# Endpoint: POST /generate_study_plan
+# Description: Generates a personalized study plan for a user
+
+curl -X POST "http://localhost:8080/generate_study_plan" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "user_id": 123
+  }'
+
+# =============================================================================
+# 5. PLAN ENDPOINT API
+# =============================================================================
+# Endpoint: POST /plan
+# Description: Executes planning logic for user requests
+
+curl -X POST "http://localhost:8080/plan" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "user_input": "I want to improve my math skills",
+    "user_id": 123,
+    "conversationId": "conv_789"
+  }'
+
+# =============================================================================
+# 6. GET USER CONVERSATIONS API
+# =============================================================================
+# Endpoint: GET /conversations/{user_id}
+# Description: Retrieves all conversations for a specific user
+
+curl -X GET "http://localhost:8080/conversations/user_456" \
+  -H "Content-Type: application/json"
+
+# =============================================================================
+# 7. GET CONVERSATION MESSAGES API
+# =============================================================================
+# Endpoint: GET /messages/{conversation_id}
+# Description: Retrieves all messages for a specific conversation
+
+curl -X GET "http://localhost:8080/messages/conv_789" \
+  -H "Content-Type: application/json"
+
+# =============================================================================
+# 8. CALCULATE AVERAGE DIFFICULTY API
+# =============================================================================
+# Endpoint: POST /calculate-avg-difficulty
+# Description: Calculates average difficulty scores for questions
+
+curl -X POST "http://localhost:8080/calculate-avg-difficulty" \
+  -H "Content-Type: application/json"
+
+# =============================================================================
+# 9. GENERATE QUESTIONS API
+# =============================================================================
+# Endpoint: POST /generate-questions
+# Description: Generates practice questions for specified exams
+
+# Basic usage (first time generating questions)
+curl -X POST "http://localhost:8080/generate-questions" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "exam_name": "CLAT",
+    "topic_name": "Constitutional Law",
+    "no_of_questions": 5
+  }'
+
+# Advanced usage (with previous questions to avoid repetition)
+curl -X POST "http://localhost:8080/generate-questions" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "exam_name": "CLAT",
+    "topic_name": "Constitutional Law",
+    "no_of_questions": 10,
+    "sample_questions": [
+      "Which article of the Indian Constitution deals with the Right to Equality?",
+      "Who is the final authority to interpret the Constitution of India?",
+      "In which year was the CLAT first introduced?"
+    ]
+  }'
+
+# Generate questions for a different exam and topic
+curl -X POST "http://localhost:8080/generate-questions" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "exam_name": "JEE",
+    "topic_name": "Calculus",
+    "no_of_questions": 3,
+    "sample_questions": [
+      "What is the derivative of x^2?",
+      "Calculate the integral of sin(x)"
+    ]
+  }'
+
+# =============================================================================
+# 10. RUN RISK ADJUSTMENT API
+# =============================================================================
+# Endpoint: POST /run-risk-adjustment
+# Description: Runs risk adjustment calculations for IPMAT exam
+
+curl -X POST "http://localhost:8080/run-risk-adjustment" \
+  -H "Content-Type: application/json"
+
+# =============================================================================
+# ALTERNATIVE FORMATS AND EXAMPLES
+# =============================================================================
+
+# Minimal chat request (only required fields)
+curl -X POST "http://localhost:8080/initiate_chat" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "session_id": "minimal_session",
+    "user_input": "Help me with physics",
+    "game_name": "Study Helper",
+    "game_description": "Educational assistant"
+  }'
+
+# Study plan with different user ID
+curl -X POST "http://localhost:8080/generate_study_plan" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "user_id": 999
+  }'
+
+# Plan request with different conversation
+curl -X POST "http://localhost:8080/plan" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "user_input": "Create a study schedule for next week",
+    "user_id": 456,
+    "conversationId": "conv_abc123"
+  }'
+
+# Different test assessment
+curl -X POST "http://localhost:8080/assess_question_difficulty" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "test_id": "clat_2024",
+    "year": "2024"
+  }'
+
+# =============================================================================
+# ERROR HANDLING EXAMPLES
+# =============================================================================
+
+# Invalid user_id (should return 400)
+curl -X POST "http://localhost:8080/generate_study_plan" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "user_id": "invalid_id"
+  }'
+
+# Missing required fields (should return 422 validation error)
+curl -X POST "http://localhost:8080/initiate_chat" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "user_input": "Hello"
+  }'
+
+# =============================================================================
+# NOTES
+# =============================================================================
+# 1. Replace "localhost:8080" with your actual server URL
+# 2. Update user_id, session_id, and conversationId values as needed
+# 3. The server runs on port 8080 by default (as seen in app.py)
+# 4. All POST requests require Content-Type: application/json header
+# 5. GET requests don't require a request body
+# 6. Error responses will include appropriate HTTP status codes and error messages
+# 7. Some endpoints may require database connectivity and proper environment variables 
